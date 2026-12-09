@@ -1,7 +1,7 @@
 {
   "name": "abestar-api",
   "displayName": "Abestar API",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Helps AI coding tools integrate the Abestar API correctly: text translation, speech-to-text, SSE streaming, dictionaries and usage.",
   "author": { "name": "Abestar", "url": "https://github.com/abestar-ai" },
   "license": "MIT",

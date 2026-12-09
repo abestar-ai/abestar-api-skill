@@ -1,6 +1,6 @@
 ---
 name: abestar-api
-version: 0.2.0
+version: 0.2.1
 description: 串接 Abestar API 時使用：文字翻譯、語音辨識（ASR、語音轉文字、字幕）、SSE 串流、字庫、用量查詢、錯誤排查、上線檢查。Use when integrating the Abestar API for translation, speech-to-text, transcription, subtitles, dictionaries or usage, or when debugging Abestar errors such as multipart_field_order or quota_exceeded.
 ---
 

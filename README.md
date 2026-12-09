@@ -19,10 +19,16 @@ An Agent Skill that teaches AI coding tools (Claude Code, Codex, Cursor, GitHub 
 npx skills add abestar-ai/abestar-api-skill
 ```
 
+| 工具 | 安裝方式 | 實測 |
+|---|---|---|
+| Claude Code | 插件市集 | 從 GitHub 安裝後問預設模型代碼，答對並引用 skill 檔案 |
+| Codex | `npx skills add` | 同上（Codex CLI 0.175.0），讀的是 `.agents/skills/abestar-api` |
+| Cursor、GitHub Copilot、Gemini CLI | `npx skills add` | 未實測 |
+
 **手動安裝**（固定版本、或工具不在上面）
 
 ```bash
-git clone --branch v0.2.0 https://github.com/abestar-ai/abestar-api-skill
+git clone --branch v0.2.1 https://github.com/abestar-ai/abestar-api-skill
 cd <你的專案>
 ../abestar-api-skill/install.sh --target <target>
 ```
@@ -33,7 +39,7 @@ cd <你的專案>
 | Gemini CLI | `gemini` | `GEMINI.md` 入口 | 安裝＋冒煙測試 |
 | 其他讀 `AGENTS.md` 的工具 | `agents` | `AGENTS.md` 入口 | 用 Gemini CLI 讀 `AGENTS.md` 冒煙測試 |
 
-`cursor`、`codex` 與 `agents` 相同，尚未用該工具實測。除了 Claude Code，其他都只支援專案安裝；Claude Code 可加 `--global` 裝到使用者目錄。Gemini CLI 第一次在專案開啟時要信任該資料夾，入口檔才會載入。
+`cursor`、`codex` 與 `agents` 相同；手動安裝的這三個 target 尚未用該工具實測（Codex 用 `npx skills add` 已實測）。除了 Claude Code，其他都只支援專案安裝；Claude Code 可加 `--global` 裝到使用者目錄。Gemini CLI 第一次在專案開啟時要信任該資料夾，入口檔才會載入。
 
 **確認安裝成功**：問 AI「Abestar ASR 的預設模型代碼是什麼？」，答 `tranc-adv-v1` 就代表已載入。這個代碼在網路上查得到，工具若會上網搜尋，請確認它讀的是 skill 檔案而不是搜尋結果。
 

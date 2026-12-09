@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+README 補上各工具的實測狀態：Codex 用 `npx skills add` 安裝已實測。
+
 ## 0.2.0
 
 改成插件結構：Claude Code 可用 `/plugin marketplace add` 安裝，其他工具可用 `npx skills add`。Skill 移到 `skills/abestar-api/`，加上 MIT 授權。
