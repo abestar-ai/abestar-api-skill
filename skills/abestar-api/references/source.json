@@ -1,0 +1,13 @@
+{
+  "ref": "v1.4.7",
+  "commit": "6127fd6cbf2ebc50942867782b5818bc47539935",
+  "files": {
+    "conventions.md": "ff58d55e9e80f0a566e499b718df80eaeba7b361ade0614d39932ae98165c373",
+    "errors.md": "8828fe4129b59b11c703e466e8d2d47a3c31bd00bae9ef019920c2847074aca7",
+    "translation.md": "fc5b7a0221517dca398d80cc0b799cfb8bf5a5adc2309c5a29debc3c1b158732",
+    "asr.md": "0f6579ff7bcf404775e8b0776a038e052910c487548027a724ee63efa39e4f48",
+    "dictionary.md": "41ae12613c08b55a6c31b1df325b89b6ceb2eac548ac3fc84b2b91b4a4bd2132",
+    "usage.md": "0fda7d8d78cd5e9bd83eeb7fabdcd5b9ee00141d399f302c873b09dd6d8628d3",
+    "languages.md": "c4347438ddacad94570790fd5fcdd47052a07ee959f81a6598147c80c6fc64e3"
+  }
+}

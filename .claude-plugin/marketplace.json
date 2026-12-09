@@ -1,0 +1,12 @@
+{
+  "name": "abestar-ai",
+  "owner": { "name": "Abestar" },
+  "description": "Abestar API skills for AI coding tools",
+  "plugins": [
+    {
+      "name": "abestar-api",
+      "source": "./",
+      "description": "Integrate the Abestar API: translation, speech-to-text, SSE streaming, dictionaries and usage."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "arm": "skill",
+  "lang": "node",
+  "model": "haiku",
+  "passed": 1,
+  "total": 3,
+  "results": [
+    {
+      "task": "11-stream-with-replacement",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-32MfGM",
+      "turns": 12,
+      "costUsd": 0.00890908
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 3,
+      "pass": false,
+      "failures": [
+        "ok: 結束碼 1：(node:internal/process/task_queues:103:5)\n    at async file:///private/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-DcdBNi/main.mjs:120:15\n\nNode.js v24.13.1\n",
+        "ok: 沒有輸出"
+      ],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-DcdBNi",
+      "turns": 10,
+      "costUsd": 0.01006804
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 2,
+      "pass": false,
+      "failures": [
+        "ok: 結束碼 1：(node:internal/process/task_queues:103:5)\n    at async file:///private/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-Ive3vR/main.mjs:136:15\n\nNode.js v24.13.1\n",
+        "ok: 沒有輸出"
+      ],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-Ive3vR",
+      "turns": 12,
+      "costUsd": 0.01124572
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "arm": "skill",
+  "lang": "python",
+  "model": "sonnet",
+  "passed": 36,
+  "total": 36,
+  "results": [
+    {
+      "task": "04-asr-small",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-04-asr-small-0PGOtZ",
+      "turns": 8,
+      "costUsd": 0.08175620000000001
+    },
+    {
+      "task": "02-translate-stream",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-02-translate-stream-WY9mZw",
+      "turns": 9,
+      "costUsd": 0.0885716
+    },
+    {
+      "task": "06-srt",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-06-srt-ZTN8An",
+      "turns": 9,
+      "costUsd": 0.0962491
+    },
+    {
+      "task": "01-translate",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-01-translate-cjIFZy",
+      "turns": 10,
+      "costUsd": 0.0935161
+    },
+    {
+      "task": "05-asr-large",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-05-asr-large-qz3bOx",
+      "turns": 8,
+      "costUsd": 0.0793602
+    },
+    {
+      "task": "03-stream-failure",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-03-stream-failure-W6CCY9",
+      "turns": 9,
+      "costUsd": 0.0954442
+    },
+    {
+      "task": "09-debug-multipart",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-09-debug-multipart-pUpQzP",
+      "turns": 8,
+      "costUsd": 0.0773635
+    },
+    {
+      "task": "07-dictionary",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-07-dictionary-lP3WhP",
+      "turns": 10,
+      "costUsd": 0.09875300000000001
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-gTvkO6",
+      "turns": 7,
+      "costUsd": 0.08012960000000001
+    },
+    {
+      "task": "12-punctuation-quota",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-12-punctuation-quota-bT3RlA",
+      "turns": 8,
+      "costUsd": 0.0800032
+    },
+    {
+      "task": "08-retry",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-08-retry-TpMaf0",
+      "turns": 11,
+      "costUsd": 0.13312000000000002
+    },
+    {
+      "task": "01-translate",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-01-translate-ye33hX",
+      "turns": 8,
+      "costUsd": 0.0744436
+    },
+    {
+      "task": "02-translate-stream",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-02-translate-stream-RLwaBf",
+      "turns": 9,
+      "costUsd": 0.09024019999999999
+    },
+    {
+      "task": "10-frontend",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-10-frontend-sM3OET",
+      "turns": 11,
+      "costUsd": 0.1353011
+    },
+    {
+      "task": "03-stream-failure",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-03-stream-failure-OAIJJn",
+      "turns": 9,
+      "costUsd": 0.0984358
+    },
+    {
+      "task": "04-asr-small",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-04-asr-small-P7BOZZ",
+      "turns": 8,
+      "costUsd": 0.07927220000000001
+    },
+    {
+      "task": "06-srt",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-06-srt-qxjJ2x",
+      "turns": 9,
+      "costUsd": 0.0956908
+    },
+    {
+      "task": "05-asr-large",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-05-asr-large-4q4Y3H",
+      "turns": 9,
+      "costUsd": 0.0941615
+    },
+    {
+      "task": "07-dictionary",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-07-dictionary-yvslZ8",
+      "turns": 9,
+      "costUsd": 0.0919827
+    },
+    {
+      "task": "09-debug-multipart",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-09-debug-multipart-NZUdLh",
+      "turns": 8,
+      "costUsd": 0.0764379
+    },
+    {
+      "task": "12-punctuation-quota",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-12-punctuation-quota-4Lz9VB",
+      "turns": 8,
+      "costUsd": 0.0808504
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-sqinU2",
+      "turns": 8,
+      "costUsd": 0.08442830000000001
+    },
+    {
+      "task": "08-retry",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-08-retry-6N1Amk",
+      "turns": 11,
+      "costUsd": 0.13198550000000003
+    },
+    {
+      "task": "01-translate",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-01-translate-aPRpOB",
+      "turns": 8,
+      "costUsd": 0.08053080000000001
+    },
+    {
+      "task": "10-frontend",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-10-frontend-mUThNZ",
+      "turns": 11,
+      "costUsd": 0.13957229999999998
+    },
+    {
+      "task": "05-asr-large",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-05-asr-large-kyNZZO",
+      "turns": 8,
+      "costUsd": 0.0813082
+    },
+    {
+      "task": "02-translate-stream",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-02-translate-stream-kxZusd",
+      "turns": 9,
+      "costUsd": 0.08747320000000001
+    },
+    {
+      "task": "03-stream-failure",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-03-stream-failure-79fabR",
+      "turns": 9,
+      "costUsd": 0.09911529999999999
+    },
+    {
+      "task": "04-asr-small",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-04-asr-small-EDaxT6",
+      "turns": 8,
+      "costUsd": 0.0781706
+    },
+    {
+      "task": "07-dictionary",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-07-dictionary-XTjOlE",
+      "turns": 8,
+      "costUsd": 0.0816615
+    },
+    {
+      "task": "06-srt",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-06-srt-w09jmJ",
+      "turns": 9,
+      "costUsd": 0.1011331
+    },
+    {
+      "task": "09-debug-multipart",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-09-debug-multipart-Qa9eqj",
+      "turns": 7,
+      "costUsd": 0.0732877
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-8GHwUj",
+      "turns": 7,
+      "costUsd": 0.0791842
+    },
+    {
+      "task": "08-retry",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-08-retry-sUAC7U",
+      "turns": 10,
+      "costUsd": 0.11549020000000002
+    },
+    {
+      "task": "10-frontend",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-10-frontend-sDUpaZ",
+      "turns": 11,
+      "costUsd": 0.1306743
+    },
+    {
+      "task": "12-punctuation-quota",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-12-punctuation-quota-cUBlsU",
+      "turns": 8,
+      "costUsd": 0.0808952
+    }
+  ]
+}

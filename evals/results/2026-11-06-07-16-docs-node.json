@@ -1,0 +1,36 @@
+{
+  "arm": "docs",
+  "lang": "node",
+  "model": "haiku",
+  "passed": 3,
+  "total": 3,
+  "results": [
+    {
+      "task": "11-stream-with-replacement",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-GZD2DP",
+      "turns": 4,
+      "costUsd": 0.011288649999999999
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-V2NskF",
+      "turns": 3,
+      "costUsd": 0.01122238
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-ugVSbu",
+      "turns": 4,
+      "costUsd": 0.01172549
+    }
+  ]
+}

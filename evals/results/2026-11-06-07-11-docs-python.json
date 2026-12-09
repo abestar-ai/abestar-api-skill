@@ -1,0 +1,36 @@
+{
+  "arm": "docs",
+  "lang": "python",
+  "model": "sonnet",
+  "passed": 3,
+  "total": 3,
+  "results": [
+    {
+      "task": "11-stream-with-replacement",
+      "round": 3,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-YZEeWO",
+      "turns": 3,
+      "costUsd": 0.122863
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 2,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-ZtEULb",
+      "turns": 3,
+      "costUsd": 0.128161
+    },
+    {
+      "task": "11-stream-with-replacement",
+      "round": 1,
+      "pass": true,
+      "failures": [],
+      "dir": "/var/folders/7c/9zlshrd163z8zr0xhgn2xh100000gn/T/abestar-eval-11-stream-with-replacement-0cTYw2",
+      "turns": 3,
+      "costUsd": 0.128607
+    }
+  ]
+}

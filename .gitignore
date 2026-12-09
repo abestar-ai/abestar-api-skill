@@ -1,0 +1,5 @@
+node_modules/
+evals/work/
+.DS_Store
+.env
+.internal-patterns
